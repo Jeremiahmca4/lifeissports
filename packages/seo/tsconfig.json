@@ -1,0 +1,7 @@
+{
+  "extends": "@lis/config/tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist"
+  },
+  "include": ["src"]
+}

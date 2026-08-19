@@ -1,0 +1,17 @@
+/**
+ * Base element styles that lean on the CSS variables set by <ThemeStyle>.
+ * Import this once from each brand app's globals.css alongside Tailwind's
+ * base/components/utilities layers.
+ */
+body {
+  background-color: var(--lis-color-background);
+  color: var(--lis-color-foreground);
+  font-family: var(--lis-font-body);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--lis-font-display);
+}
